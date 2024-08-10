@@ -1,4 +1,4 @@
-<p align="center"><img src="/buho-stocks/img/logo.png" alt="Buho-Stocks logo" style={{width: 200 }}/></p>
+<p align="center"><img src="https://github.com/user-attachments/assets/07ef9f90-e3b5-4bda-85d8-067369e64b78" alt="Buho-Stocks logo" width="200"/></p>
 
 <p align="center">Application to manage and track a stocks portfolio with dividends and return for a <a href="https://en.wikipedia.org/wiki/Buy_and_hold" title="Wikipedia">Buy & Hold investment</a> investment strategy.</p>
 
@@ -12,7 +12,7 @@ Using a spreadsheet to manage a portfolio can become a complicated and tedious t
 
 ## Architecture
 
-<p align="center"><img src="/buho-stocks/img/buho-stocks-architecture.png" alt="Buho-Stocks Architecture" style={{width: 600 }}/></p>
+<p align="center"><img src="/buho-stocks/img/buho-stocks-architecture.png" alt="Buho-Stocks Architecture" width="600"/></p>
 
 The application is composed of several nodes, each one with function:
 
