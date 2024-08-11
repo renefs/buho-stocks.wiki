@@ -6,12 +6,16 @@
 
 - [Deploy using Docker Compose][deploymentdocker]
 
+## User manual
+
+- [1.][Initialize App data][initializeappdata]
+
 ## Technical documentation
 
 - [1. Requirements][requirements]
 - [2. Database Selection][databaseselection]
 - [3. Install and run the project locally][runlocally]
-- [User manual][usermanual]
+
 
 [home]: https://github.com/myproject/wiki/Home
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
@@ -20,3 +24,4 @@
 [databaseselection]: https://github.com/bocabitlabs/buho-stocks/wiki/Database-selection
 [runlocally]: https://github.com/bocabitlabs/buho-stocks/wiki/Install-and-run-the-project-locally
 [deploymentdocker]: https://github.com/bocabitlabs/buho-stocks/wiki/Deploy-using-Docker-Compose
+[initializeappdata]: https://github.com/bocabitlabs/buho-stocks/wiki/Initialize-the-app-data
