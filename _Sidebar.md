@@ -8,7 +8,7 @@
 
 ## User manual
 
-- [1.][Initialize App data][initializeappdata]
+- [1. Initialize App data][initializeappdata]
 
 ## Technical documentation
 
