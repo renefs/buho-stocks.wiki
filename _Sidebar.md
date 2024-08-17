@@ -9,7 +9,8 @@
 ## User manual
 
 - [1. Initialize App data][initializeappdata]
-- [2. Create your first portfolio and company][createportfolio]
+- [2. Create your first portfolio][createportfolio]
+- [3. Create your first company][createcompany]
 
 ## Technical documentation
 
