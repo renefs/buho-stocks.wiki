@@ -1,27 +1,15 @@
-# Create your first portfolio and company
+# 2. Create your first portfolio and company
 
 The first thing to do is to create your first portfolio and add your first company to it.
 
-To do that, just go to home and click the "Add portfolio" to display the portfolio details form.
+To do that, just go to the home screen and click "Add portfolio" to display the portfolio details form.
 
-<p align="center">
-<img src={require('./assets/screenshots/0.100.6/add-portfolio.png').default} alt="Buho Stocks add portfolio"/>
-</p>
+<img width="1300" alt="add-first-portfolio-buho-stocks" src="https://github.com/user-attachments/assets/7275a4cc-cd62-4541-a9f9-6ef848edf438">
 
 Once the portfolio is created, you can select it to view its details.
 
-<p align="center">
-<img src={require('./assets/screenshots/0.100.6/first-portfolio.png').default} alt="Buho Stocks portfolio list"/>
-</p>
+<img width="1300" alt="Portfolio list Buho Stocks" src="https://github.com/user-attachments/assets/35aa88d1-8778-409b-a98a-19f90fda62e6">
 
-Once you are on the portfolio details page, you can add your first company from there.
+<img width="1300" alt="Portfolio details page empty" src="https://github.com/user-attachments/assets/a4e32df9-bb67-4749-b357-bb87f589286b">
 
-<p align="center">
-<img src={require('./assets/screenshots/0.100.6/portfolio-details.png').default} alt="Portfolio details"/>
-</p>
-
-Once added, it should appear on the companies list.
-
-<p align="center">
-<img src={require('./assets/screenshots/0.100.6/companies-list.png').default} alt="Companies list"/>
-</p>
+Once you are on the portfolio details page, you can add your first company.
