@@ -13,16 +13,16 @@ I recommend using `pyenv` to install the Python version of your choice:
 brew install pyenv
 ```
 
-Install Python 3.10:
+Install Python 3.11:
 
 ```bash
-pyenv install 3.10
+pyenv install 3.11
 ```
 
-Activate Python 3.10 on the local folder:
+Activate Python 3.11 on the local folder:
 
 ```bash
-pyenv local 3.10
+pyenv local 3.11
 ```
 
 ### Install Poetry
@@ -63,7 +63,7 @@ python manage.py migrate
 
 Backend:
 ```bash
-python manage.py runserver 0.0.0.0:8001
+python manage.py runserver
 ```
 
 ## Client
