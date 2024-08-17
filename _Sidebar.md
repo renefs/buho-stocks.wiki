@@ -18,7 +18,7 @@
 - [3. Install and run the project locally][runlocally]
 
 
-[home]: https://github.com/myproject/wiki/Home
+[home]: https://github.com/bocabitlabs/buho-stocks/wiki
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
 [usermanual]: https://github.com/myproject/wiki/User-manual
 [requirements]: https://github.com/bocabitlabs/buho-stocks/wiki/Requirements
