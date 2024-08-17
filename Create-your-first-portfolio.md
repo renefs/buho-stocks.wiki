@@ -1,4 +1,4 @@
-# 2. Create your first portfolio and company
+# 2. Create your first portfolio
 
 The first thing to do is to create your first portfolio and add your first company to it.
 
