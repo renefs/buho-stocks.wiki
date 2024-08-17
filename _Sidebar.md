@@ -27,4 +27,5 @@
 [runlocally]: https://github.com/bocabitlabs/buho-stocks/wiki/Install-and-run-the-project-locally
 [deploymentdocker]: https://github.com/bocabitlabs/buho-stocks/wiki/Deploy-using-Docker-Compose
 [initializeappdata]: https://github.com/bocabitlabs/buho-stocks/wiki/Initialize-the-app-data
-[createportfolio]: https://github.com/bocabitlabs/buho-stocks/wiki/Create-your-first-portfolio-and-company
+[createportfolio]: https://github.com/bocabitlabs/buho-stocks/wiki/Create-your-first-portfolio
+[createcompany]: https://github.com/bocabitlabs/buho-stocks/wiki/Create-your-first-company
