@@ -12,4 +12,4 @@ Once the portfolio is created, you can select it to view its details.
 
 <img width="1300" alt="Portfolio details page empty" src="https://github.com/user-attachments/assets/a4e32df9-bb67-4749-b357-bb87f589286b">
 
-Once you are on the portfolio details page, you can add your first company.
+Next: [Create your first company](https://github.com/bocabitlabs/buho-stocks/wiki/Create-your-first-company)
